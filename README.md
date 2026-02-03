@@ -77,17 +77,6 @@ Airflow, Spark, Kafka, DBT, PostgreSQL, Milvus, Knowledge Graphs
 **MLOps & DevOps**  
 Docker, CI/CD, Git, MLflow, Prometheus, Grafana, Linux, Cloud (AWS, GCP)
 
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=PoorneshShiva&show_icons=true&hide_border=true&theme=default" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PoorneshShiva&hide_border=true&theme=default" height="150"/>
-</p>
-
----
-
 ## 📌 Philosophy
 
 I don’t optimize for demos.  
